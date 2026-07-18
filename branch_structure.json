@@ -1,0 +1,18 @@
+{
+  "default_branch": "main",
+  "branches": [
+    "fix/16-geospatial-search-index",
+    "main",
+    "origin"
+  ],
+  "parent": {
+    "fix/16-geospatial-search-index": "main",
+    "main": null,
+    "origin": "main"
+  },
+  "order": [
+    "main",
+    "fix/16-geospatial-search-index",
+    "origin"
+  ]
+}
